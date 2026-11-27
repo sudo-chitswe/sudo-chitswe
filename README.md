@@ -27,8 +27,8 @@
 
 # 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=sudochitswe-v2&show_icons=true)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=sudochitswe-v2)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sudochitswe-v2&layout=compact)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=sudo-chitswe&show_icons=true)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=sudo-chitswe)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sudo-chitswe&layout=compact)
 
 
